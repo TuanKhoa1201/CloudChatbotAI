@@ -1,0 +1,5 @@
+elasticsearch
+langchain-community
+Flask
+openai
+langchain_huggingface
